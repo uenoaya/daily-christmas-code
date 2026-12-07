@@ -1,6 +1,6 @@
 # Daily Christmas Code 🎄
 
-Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engine. One new effect every day, full source included.
+Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engine. Full source included.
 
 **English** · [简体中文](README.zh-CN.md)
 
@@ -10,7 +10,7 @@ Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engin
 <img src="assets/silver_tree.gif" width="30%" alt="Silver Ribbon Tree">
 </p>
 
-> **3 effects so far, and a new one lands every day until Christmas.**
+> **3 effects so far, and more on the way through the holidays.**
 > ⭐ Star this repo, then 👀 Watch → Custom → Releases, and you won't miss the next one.
 
 ## Effects

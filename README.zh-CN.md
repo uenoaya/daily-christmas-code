@@ -1,6 +1,6 @@
 # 每日圣诞代码 🎄
 
-用代码画出来的圣诞场景：Python + NumPy + Pillow，没有游戏引擎。每天更新一款，完整源码。
+用代码画出来的圣诞场景：Python + NumPy + Pillow，没有游戏引擎。完整源码。
 
 [English](README.md) · **简体中文**
 
@@ -10,7 +10,7 @@
 <img src="assets/silver_tree.gif" width="30%" alt="银色光带圣诞树">
 </p>
 
-> **目前已开源 3 款，圣诞节前每天更新一款。**
+> **目前已开源 3 款，圣诞期间陆续更新。**
 > ⭐ 点个 Star，再点 👀 Watch → Custom → Releases，下一款上线你会第一时间收到通知。
 
 ## 效果列表
