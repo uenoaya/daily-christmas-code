@@ -40,7 +40,7 @@ python3 particle_tree.py
 
 抖音：uenoaya · [TikTok @vyrafx.studio](https://www.tiktok.com/@vyrafx.studio) · GitHub：[@uenoaya](https://github.com/uenoaya)
 
-用这份代码做了自己的版本？发出来并 @ 我，我想看看。
+用这份代码做了自己的版本？发出来并 @ 我 围观吧！
 
 ## 许可
 
