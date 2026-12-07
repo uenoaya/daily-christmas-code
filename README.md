@@ -1,0 +1,47 @@
+# Daily Christmas Code 🎄
+
+Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engine. One new effect every day, full source included.
+
+**English** · [简体中文](README.zh-CN.md)
+
+<p align="center">
+<img src="assets/christmas_tree.gif" width="30%" alt="Snowy Night Tree">
+<img src="assets/particle_tree.gif" width="30%" alt="Aurora Particle Tree">
+<img src="assets/silver_tree.gif" width="30%" alt="Silver Ribbon Tree">
+</p>
+
+> **3 effects so far, and a new one lands every day until Christmas.**
+> ⭐ Star this repo, then 👀 Watch → Custom → Releases, and you won't miss the next one.
+
+## Effects
+
+| # | Effect | Run | Video |
+|---|---|---|---|
+| 1 | **Snowy Night Tree**<br>A slowly turning 3D pine with twinkling lights, light ribbons and falling snow. Its own source code scrolls past. | `python3 christmas_tree.py --tiktok --video tree.mp4` | [Douyin](https://www.douyin.com/video/7715407112843421882) |
+| 2 | **Aurora Particle Tree**<br>A tree grown from drifting particles under a northern-lights sky, with ornaments, fireworks and a greeting. | `python3 particle_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716203644344978706) |
+| 3 | **Silver Ribbon Tree**<br>Fireworks burst, ribbons of light spiral in and gather into a tree, then a finale of light. | `python3 silver_tree.py` | [Douyin](https://www.douyin.com/video/7716205764264609649) |
+
+## Run it
+
+```bash
+git clone https://github.com/uenoaya/daily-christmas-code.git
+cd daily-christmas-code
+pip install -r requirements.txt
+python3 particle_tree.py
+```
+
+- Tested on Python 3.11. Video export needs [ffmpeg](https://ffmpeg.org/) (`brew install ffmpeg` or `apt install ffmpeg`).
+- Every effect can render a single still: `python3 particle_tree.py --shot tree.png --time 8`.
+- Change the greeting with `--text "Happy Holidays"`.
+- `christmas_tree.py` also has a live window (needs `pygame-ce`) and a web page mode (`--web`).
+- Fonts are not bundled. macOS system fonts are used when present, otherwise DejaVu or Pillow's default. On Linux and Windows, keep greetings in English; Chinese text may render as boxes.
+
+## Find me
+
+[TikTok @vyrafx.studio](https://www.tiktok.com/@vyrafx.studio) · Douyin: uenoaya · GitHub: [@uenoaya](https://github.com/uenoaya)
+
+Made something with this code? Post it and tag me, I'd love to see it.
+
+## License
+
+[MIT](LICENSE). Use it, remix it, post videos made with it. A mention is appreciated but not required.
