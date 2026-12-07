@@ -21,7 +21,7 @@
 | 1 | **雪夜旋转圣诞树**<br>慢慢旋转的立体松树，闪灯、光带、飘雪，画面里滚动着它自己的源码。 | `python3 christmas_tree.py --tiktok --video tree.mp4` | [抖音](https://www.douyin.com/video/7715407112843421882) |
 | 2 | **极光粒子圣诞树**<br>极光夜空下，漂浮的粒子聚成一棵圣诞树，挂上装饰，放起烟花，写出贺词。 | `python3 particle_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716203644344978706) |
 | 3 | **银色光带圣诞树**<br>烟花炸开，光带盘旋、收拢，长成一棵银色的树，最后以一场光雨收尾。 | `python3 silver_tree.py` | [抖音](https://www.douyin.com/video/7716205764264609649) |
-| 4 | **虚焦对焦圣诞树**<br>虚焦的光圈慢慢对上焦，聚成一棵圣诞树，树顶的星星也是粒子拼的。 | `python3 bokeh_tree.py` | [抖音](https://www.douyin.com/video/7716429200090391291) |
+| 4 | **虚焦对焦圣诞树**<br>虚焦的光圈慢慢对上焦，聚成一棵圣诞树，树顶的星星也是粒子拼的。 | `python3 bokeh_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716419335622872328) · [抖音](https://www.douyin.com/video/7716429200090391291) |
 
 ## 怎么运行
 

@@ -21,7 +21,7 @@ Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engin
 | 1 | **Snowy Night Tree**<br>A slowly turning 3D pine with twinkling lights, light ribbons and falling snow. Its own source code scrolls past. | `python3 christmas_tree.py --tiktok --video tree.mp4` | [Douyin](https://www.douyin.com/video/7715407112843421882) |
 | 2 | **Aurora Particle Tree**<br>A tree grown from drifting particles under a northern-lights sky, with ornaments, fireworks and a greeting. | `python3 particle_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716203644344978706) |
 | 3 | **Silver Ribbon Tree**<br>Fireworks burst, ribbons of light spiral in and gather into a tree, then a finale of light. | `python3 silver_tree.py` | [Douyin](https://www.douyin.com/video/7716205764264609649) |
-| 4 | **Bokeh Focus Tree**<br>Out-of-focus lights drift into focus and settle into a tree, crowned by a star made of particles. | `python3 bokeh_tree.py` | [Douyin](https://www.douyin.com/video/7716429200090391291) |
+| 4 | **Bokeh Focus Tree**<br>Out-of-focus lights drift into focus and settle into a tree, crowned by a star made of particles. | `python3 bokeh_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716419335622872328) · [Douyin](https://www.douyin.com/video/7716429200090391291) |
 
 ## Run it
 
