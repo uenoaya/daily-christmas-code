@@ -5,12 +5,13 @@ Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engin
 **English** · [简体中文](README.zh-CN.md)
 
 <p align="center">
-<img src="assets/christmas_tree.gif" width="30%" alt="Snowy Night Tree">
-<img src="assets/particle_tree.gif" width="30%" alt="Aurora Particle Tree">
-<img src="assets/silver_tree.gif" width="30%" alt="Silver Ribbon Tree">
+<img src="assets/christmas_tree.gif" width="22%" alt="Snowy Night Tree">
+<img src="assets/particle_tree.gif" width="22%" alt="Aurora Particle Tree">
+<img src="assets/silver_tree.gif" width="22%" alt="Silver Ribbon Tree">
+<img src="assets/bokeh_tree.gif" width="22%" alt="Bokeh Focus Tree">
 </p>
 
-> **3 effects so far, and more on the way through the holidays.**
+> **4 effects so far, and more on the way through the holidays.**
 > ⭐ Star this repo, then 👀 Watch → Custom → Releases, and you won't miss the next one.
 
 ## Effects
@@ -20,6 +21,7 @@ Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engin
 | 1 | **Snowy Night Tree**<br>A slowly turning 3D pine with twinkling lights, light ribbons and falling snow. Its own source code scrolls past. | `python3 christmas_tree.py --tiktok --video tree.mp4` | [Douyin](https://www.douyin.com/video/7715407112843421882) |
 | 2 | **Aurora Particle Tree**<br>A tree grown from drifting particles under a northern-lights sky, with ornaments, fireworks and a greeting. | `python3 particle_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716203644344978706) |
 | 3 | **Silver Ribbon Tree**<br>Fireworks burst, ribbons of light spiral in and gather into a tree, then a finale of light. | `python3 silver_tree.py` | [Douyin](https://www.douyin.com/video/7716205764264609649) |
+| 4 | **Bokeh Focus Tree**<br>Out-of-focus lights drift into focus and settle into a tree, crowned by a star made of particles. | `python3 bokeh_tree.py` | [Douyin](https://www.douyin.com/video/7716429200090391291) |
 
 ## Run it
 
