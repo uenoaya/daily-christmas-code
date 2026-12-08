@@ -5,13 +5,14 @@
 [English](README.md) · **简体中文**
 
 <p align="center">
-<img src="assets/christmas_tree.gif" width="22%" alt="雪夜旋转圣诞树">
-<img src="assets/particle_tree.gif" width="22%" alt="极光粒子圣诞树">
-<img src="assets/silver_tree.gif" width="22%" alt="银色光带圣诞树">
-<img src="assets/bokeh_tree.gif" width="22%" alt="虚焦对焦圣诞树">
+<img src="assets/christmas_tree.gif" width="17%" alt="雪夜旋转圣诞树">
+<img src="assets/particle_tree.gif" width="17%" alt="极光粒子圣诞树">
+<img src="assets/silver_tree.gif" width="17%" alt="银色光带圣诞树">
+<img src="assets/bokeh_tree.gif" width="17%" alt="虚焦对焦圣诞树">
+<img src="assets/teal_tree.gif" width="17%" alt="粒子聚拢圣诞树">
 </p>
 
-> **目前已开源 4 款，圣诞期间陆续更新。**
+> **目前已开源 5 款，圣诞期间陆续更新。**
 > ⭐ 点个 Star，再点 👀 Watch → Custom → Releases，下一款上线你会第一时间收到通知。
 
 ## 效果列表
@@ -22,6 +23,7 @@
 | 2 | **极光粒子圣诞树**<br>极光夜空下，漂浮的粒子聚成一棵圣诞树，挂上装饰，放起烟花，写出贺词。 | `python3 particle_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716203644344978706) |
 | 3 | **银色光带圣诞树**<br>烟花炸开，光带盘旋、收拢，长成一棵银色的树，最后以一场光雨收尾。 | `python3 silver_tree.py` | [抖音](https://www.douyin.com/video/7716205764264609649) |
 | 4 | **虚焦对焦圣诞树**<br>虚焦的光圈慢慢对上焦，聚成一棵圣诞树，树顶的星星也是粒子拼的。 | `python3 bokeh_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716419335622872328) · [抖音](https://www.douyin.com/video/7716429200090391291) |
+| 5 | **粒子聚拢圣诞树**<br>四面八方的光点被吸过来，聚成一棵锯齿枝条的树，最后又散回原来的光点云里。12 秒无缝循环。 | `python3 teal_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716959438115998983) · [抖音](https://www.douyin.com/video/7716957964498454715) |
 
 ## 怎么运行
 

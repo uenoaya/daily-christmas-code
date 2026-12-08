@@ -5,13 +5,14 @@ Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engin
 **English** · [简体中文](README.zh-CN.md)
 
 <p align="center">
-<img src="assets/christmas_tree.gif" width="22%" alt="Snowy Night Tree">
-<img src="assets/particle_tree.gif" width="22%" alt="Aurora Particle Tree">
-<img src="assets/silver_tree.gif" width="22%" alt="Silver Ribbon Tree">
-<img src="assets/bokeh_tree.gif" width="22%" alt="Bokeh Focus Tree">
+<img src="assets/christmas_tree.gif" width="17%" alt="Snowy Night Tree">
+<img src="assets/particle_tree.gif" width="17%" alt="Aurora Particle Tree">
+<img src="assets/silver_tree.gif" width="17%" alt="Silver Ribbon Tree">
+<img src="assets/bokeh_tree.gif" width="17%" alt="Bokeh Focus Tree">
+<img src="assets/teal_tree.gif" width="17%" alt="Particle Gathering Tree">
 </p>
 
-> **4 effects so far, and more on the way through the holidays.**
+> **5 effects so far, and more on the way through the holidays.**
 > ⭐ Star this repo, then 👀 Watch → Custom → Releases, and you won't miss the next one.
 
 ## Effects
@@ -22,6 +23,7 @@ Christmas scenes drawn entirely in code. Python, NumPy and Pillow, no game engin
 | 2 | **Aurora Particle Tree**<br>A tree grown from drifting particles under a northern-lights sky, with ornaments, fireworks and a greeting. | `python3 particle_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716203644344978706) |
 | 3 | **Silver Ribbon Tree**<br>Fireworks burst, ribbons of light spiral in and gather into a tree, then a finale of light. | `python3 silver_tree.py` | [Douyin](https://www.douyin.com/video/7716205764264609649) |
 | 4 | **Bokeh Focus Tree**<br>Out-of-focus lights drift into focus and settle into a tree, crowned by a star made of particles. | `python3 bokeh_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716419335622872328) · [Douyin](https://www.douyin.com/video/7716429200090391291) |
+| 5 | **Particle Gathering Tree**<br>Lights drift in from every side and gather into a tree of zigzag branches, then scatter back into the cloud they came from. A seamless 12-second loop. | `python3 teal_tree.py` | [TikTok](https://www.tiktok.com/@vyrafx.studio/video/7716959438115998983) · [Douyin](https://www.douyin.com/video/7716957964498454715) |
 
 ## Run it
 
